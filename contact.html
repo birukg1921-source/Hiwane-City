@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact.html</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="clearfix">
+        <div class="logo">
+            <a href="index.html">HIWANE</a>
+        </div>
+        <nav>
+            <ul class="clearfix">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="landmarks.html">Landmarks</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Visit &  Connect with Hiwane</h1>
+        <p>Planning a trip 55 kilometers southeast of Mekelle? Send a message or check key details before heading to the
+            Land of Heaven.</p>
+        <a href="index.html" class="btn">Back to Home</a>
+    </section>
+
+    <section class="highlights clearfix">
+        <h2>Visitor Inquiry Form</h2>
+
+        <form action="#" method="get">
+            <fieldset>
+                <legend>Visitor Details</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="topic">What Would You Like to Know About?</label>
+                <select id="topic" name="topic">
+                    <option value="hiwane-town">Hiwane Town & Highland Elevation (2,064 m)</option>
+                    <option value="addi-gela">Addi Gela Reservoir</option>
+                    <option value="maryam-nazre">Maryam Nazre Aksumite Site</option>
+                    <option value="kidus-gebriel">Kidus Gebriel Church & Local Culture</option>
+                </select>
+
+                <label for="message">Your Message or Travel Notes:</label>
+                <textarea id="message" name="message" rows="4" cols="40"
+                    placeholder="Write your question or note here..."></textarea>
+
+                <input type="submit" value="Send Inquiry">
+                <input type="reset" value="Clear Form">
+            </fieldset>
+        </form>
+    </section>
+
+    <footer>
+        <p>Copyright &copy; 2026 Hiwane</p>
+    </footer>
+
+</body>
+
+</html>
